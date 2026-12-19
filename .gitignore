@@ -1,0 +1,24 @@
+# Credentials and Secrets
+.env
+*.pem
+*.key
+secrets/
+credentials/
+
+#private ssh material
+
+.ssh/
+id_ed25519
+
+# Temporary Files
+.tmp
+.log
+.bak
+
+#Virtual Machine Files
+*.vdi
+*.vbox-prev
+*.vmdk
+*.vhd
+*.vhd
+*.vhdx 
