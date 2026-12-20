@@ -51,12 +51,12 @@ Research: Microsoft references and verififcation output
 ## Documentation Standard 
 
 Each practical module should contain:
--Objective
--Technical background
--Prerequisites
--Implementation procedure
--Commands and explanations
--Verification and expected results
+- Objective
+- Technical background
+- Prerequisites
+- Implementation procedure
+- Commands and explanations
+- Verification and expected results
 -Troubleshooting
 -Lessons learned
 
