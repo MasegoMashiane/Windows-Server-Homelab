@@ -7,17 +7,17 @@ The project focusses on Windows Server administatration, enterprise networking, 
 
 ## Lab Environment 
 
-Component             |            Configuration
-________________________________________________
-Hypervisor            | Oracle Virtualbox
-Server OS             | Windows Server 2016
-Client OS             | Windows 7 Professional
-Domain                | corp.example.com
-server hostname       | SR-AD01
-Client hostname       | Client7-client1
-Sever IP              | 192.168.50.10
-Client IP             | 192,168.50.20
-Network               | CORP-LAB
+Component|  Configuration
+
+Hypervisor: Oracle Virtualbox
+Server OS:Windows Server 2016
+Client OS: Windows 7 Professional
+Domain: corp.example.com
+server hostname: SR-AD01
+Client hostname: Client7-client1
+Sever IP: 192.168.50.10
+Client IP: 192,168.50.20
+Network: CORP-LAB
 
 
 ## Technologies
