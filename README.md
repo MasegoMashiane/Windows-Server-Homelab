@@ -9,15 +9,15 @@ The project focusses on Windows Server administatration, enterprise networking, 
 
 Component|  Configuration
 
-Hypervisor: Oracle Virtualbox
-Server OS:Windows Server 2016
-Client OS: Windows 7 Professional
-Domain: corp.example.com
-server hostname: SR-AD01
-Client hostname: Client7-client1
-Sever IP: 192.168.50.10
-Client IP: 192,168.50.20
-Network: CORP-LAB
+* Hypervisor: Oracle Virtualbox
+* Server OS:Windows Server 2016
+* Client OS: Windows 7 Professional
+* Domain: corp.example.com
+* server hostname: SR-AD01
+* Client hostname: Client7-client1
+* Sever IP: 192.168.50.10
+* Client IP: 192,168.50.20
+* Network: CORP-LAB
 
 
 ## Technologies
@@ -41,12 +41,12 @@ Network: CORP-LAB
 
 ## Repository structure
 
-Documentation: Technical documentation and procedures
-Powershell: Administrative scripts
-Configurations: Sanitized configuration templates
-Troubleshooting: Technical investigations and resolutions
-Evidence: Screenshots, diagrams, and verification output
-Research: Microsoft references and verififcation output
+* Documentation: Technical documentation and procedures
+* Powershell: Administrative scripts
+* Configurations: Sanitized configuration templates
+* Troubleshooting: Technical investigations and resolutions
+* Evidence: Screenshots, diagrams, and verification output
+* Research: Microsoft references and verififcation output
 
 ## Documentation Standard 
 
